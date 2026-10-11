@@ -123,10 +123,8 @@ typedef struct gl_shader_s
 extern gl_shader_t gl_shaders[HWR_MAXSHADERS];
 // i fucked up and accidently removed this from gl_shaders.c, fix later though i doubt anyone will fucking care -bitten
 extern gl_shader_t gl_usershaders[HWR_MAXSHADERS];
-#if 1
 // STAR NOTE: i'm not paid enough to understand this
 extern gl_shader_t gl_fallback_shader;
-#endif
 
 // 09102020
 typedef struct gl_shaderstate_s
